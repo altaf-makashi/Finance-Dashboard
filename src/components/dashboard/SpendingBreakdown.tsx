@@ -42,7 +42,7 @@ export const SpendingBreakdown: React.FC = () => {
                 percent !== undefined ? `${name} ${(percent * 100).toFixed(0)}%` : name
               }
             >
-              {chartData.map((entry, index) => (
+              {chartData.map((_, index) => (
                 <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
               ))}
             </Pie>
