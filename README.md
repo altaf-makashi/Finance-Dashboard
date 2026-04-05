@@ -10,7 +10,7 @@ A clean, interactive finance dashboard built with React, TypeScript, and Tailwin
 ### Features
 - **Interactive Charts**: View balance trends and spending breakdowns.
 - **Role-Based UI**: Switch between Admin (Full Access) and Viewer (Read-Only).
-- **Transaction Management**: Add, edit, and delete transactions with real-time filtering.
+- **Transaction Management**: edit, and reset transactions with real-time filtering.
 - **Dark Mode**: Support for light and dark themes.
 - **Fully Responsive**: Optimized for tablet, and desktop.
 - **Data Persistence**: Saves your data using LocalStorage.
